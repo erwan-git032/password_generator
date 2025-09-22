@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Générateur de mot de passe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Générateur de mot de passe</h1>
+        <label>Longueur :</label>
+        <input type="number" id="length" value="12" min="4" max="64"><br>
+
+        <label><input type="checkbox" id="upper" checked> Majuscules</label><br>
+        <label><input type="checkbox" id="digits" checked> Chiffres</label><br>
+        <label><input type="checkbox" id="punct" checked> Symboles</label><br>
+
+        <button id="generate">Générer</button>
+
+        <h2>Mot de passe :</h2>
+        <input type="text" id="password" readonly>
+        <button id="copy">Copier</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
