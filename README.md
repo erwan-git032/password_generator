@@ -23,21 +23,16 @@ Elle dispose d'une interface web simple réalisée avec **HTML, CSS et JavaScrip
 
 ## Structure du projet
 
-```
+app.py → point d’entrée Flask, contient les routes et la logique de communication avec le frontend.
+generator.py → fonction de génération de mot de passe en Python.
+teplates/
+  index.html → interface utilisateur HTML.
+static/
+  style.css → styles CSS pour l’interface.
+  script.js → JavaScript pour gérer les interactions (génération et copie du mot de passe).
 
-password\_generator/
-│
-├── app.py              # Serveur Flask et routes
-├── backend/
-│   └── generator.py    # Fonction de génération de mots de passe
-├── templates/
-│   └── index.html      # Interface utilisateur
-├── static/
-│   ├── style.css       # Styles CSS
-│   └── script.js       # JS pour interaction avec Flask
-└── README.md           # Ce fichier
-
-````
+README.md → documentation du projet.
+.gitignore → fichiers et dossiers à ignorer par Git (environnement virtuel, fichiers compilés, IDE, etc.).
 
 ---
 
@@ -100,3 +95,4 @@ Axel ATAYI
 GitHub : [https://github.com/erwan-git032](https://github.com/erwan-git032)
 
 ```
+
